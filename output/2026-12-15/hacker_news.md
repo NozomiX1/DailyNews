@@ -3,15 +3,14 @@
 ## 📊 今日概览
 
 - 📰 **News**: 27 条
-- 💬 **Ask HN**: 2 条
-- 🚀 **Show HN**: 1 条
+- 🚀 **Show HN**: 3 条
 
 ---
 
 ## 📰 News (27)
 
 ### 1. Researcher releases iOS zero-day after no response from Apple
-> Score: 1027 | Comments: 483
+> Score: 2257 | Comments: 1119
 
 **社区观点**: 未知
 
@@ -21,301 +20,13 @@
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "Their notes to Apple below.-----I really didn&#x27;t want to drop this as a 0 day. I know the ..." — @Osito007
-> "The Apple we all know would put this person on some list and ignore all reports from them forever.<p..." — @AnonC
+> "Hi there, person who found and released it here. I did not nag them with follow ups, I honestly don&..." — @lostfnm
+> "In 1983 somebody posted (to comp.sys.unix-wizards) the source code to a direct attack upon Berkeley ..." — @canis-familiari
 
 ---
 
-### 2. Technical Review at Oxide
-> Score: 490 | Comments: 164
-
-**社区观点**: 未知
-
-🔗 [原文](https://rfd.shared.oxide.computer/rfd/0801)
-💬 [评论区](https://news.ycombinator.com/item?id=50895419)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "I really like section 4.2, &quot;LLM-authored code comments&quot;:&gt; Writing prose forces us to..." — @NobodyNada
-> "My company made similar moves a couple months ago. We have Greptile review PRs, and if it&#x27;s 5&#..." — @Manuel_D
-
----
-
-### 3. Principles of Loop Engineering
-> Score: 438 | Comments: 292
-
-**社区观点**: 未知
-
-🔗 [原文](https://jonathannen.com/principles-of-loop-engineering/)
-💬 [评论区](https://news.ycombinator.com/item?id=50903585)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "I&#x27;ve been building a software &quot;factory&quot; for my company - a mature infrastructure SaaS..." — @ttul
-> "Software development is rediscovering feedback loops and feedback driven process like Kaizen, which ..." — @Geof25
-
----
-
-### 4. How to get P-384 certificates from Let's Encrypt
-> Score: 253 | Comments: 96
-
-**社区观点**: 未知
-
-🔗 [原文](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
-💬 [评论区](https://news.ycombinator.com/item?id=50854178)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "I was thinking of going to RSA-3072 or even RSA-4096 instead, where supported, because we don&#x27;t..." — @einichi
-> "OpenBSD&#x27;s acme-client defaults to RSA4096. It always has, the choice had nothing to do with the..." — @upofadown
-
----
-
-### 5. Go Contributions in the LLM Era
-> Score: 157 | Comments: 30
-
-**社区观点**: 未知
-
-🔗 [原文](https://go.dev/blog/llm-era)
-💬 [评论区](https://news.ycombinator.com/item?id=50905666)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "As a founder, I get asked quite often about customers just vibe-coding a replacement to SpiceDB. Spi..." — @jzelinskie
-> "&gt; If an author hasn’t taken the time to review and stand behind their own contribution, it is una..." — @dofm
-
----
-
-### 6. Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island
-> Score: 144 | Comments: 48
-
-**社区观点**: 未知
-
-🔗 [原文](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
-💬 [评论区](https://news.ycombinator.com/item?id=50870037)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "Almost doubling the other old members of the species (75 when it&#x27;s usually 30-40 max) is crazy...." — @torben-friis
-> "&gt; Wildlife officials believe she is at least 75 years old and has produced up to 60 eggs that hat..." — @ajcp
-
----
-
-### 7. Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act
-> Score: 144 | Comments: 72
-
-**社区观点**: 未知
-
-🔗 [原文](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
-💬 [评论区](https://news.ycombinator.com/item?id=50906896)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "I think this goes beyond clickbait and is actually misleading. So much so that it took me a while to..." — @seizethecheese
-> "FWIW politicians aren’t dumb and often ignore mass mailings where it’s clear the sender put in zero ..." — @cmiles8
-
----
-
-### 8. Spanish court has ordered Proton to comply with LaLiga's request and block sites
-> Score: 129 | Comments: 81
-
-**社区观点**: 未知
-
-🔗 [原文](https://twitter.com/ProtonVPN/status/2132843995231666445)
-💬 [评论区](https://news.ycombinator.com/item?id=50906352)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "If your VPN provider complies with any court order, you shouldn’t be using it...." — @pr337h4m
-> "Switzerland should accuse the Spanish judge of usurpation or impersonation of swiss authorities, ext..." — @nukanse
-
----
-
-### 9. Polish Diacritics: How To?
-> Score: 112 | Comments: 69
-
-**社区观点**: 未知
-
-🔗 [原文](https://www.twardoch.com/download/polishhowto/index.html)
-💬 [评论区](https://news.ycombinator.com/item?id=50887502)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "On the topic of diacritics in Polish - I have had the unfortune of reading a lot of Polish written w..." — @kjanus03
-> "What a strange document! It talks about these characters without ever coming right out and mentionin..." — @dn3500
-
----
-
-### 10. ZRuby: A Ruby Implementation in Zig
-> Score: 111 | Comments: 19
-
-**社区观点**: 未知
-
-🔗 [原文](https://github.com/tenderlove/zruby)
-💬 [评论区](https://news.ycombinator.com/item?id=50906148)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "I can see the following strategy working out:* 1. A new Ruby implementation that supports somethi..." — @iagooar
-> "Hello! Happy to answer any questions here. I posted kind of a roadmap on the Zig forum:<a href="h..." — @tenderlove
-
----
-
-### 11. Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect
-> Score: 98 | Comments: 75
-
-**社区观点**: 未知
-
-🔗 [原文](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
-💬 [评论区](https://news.ycombinator.com/item?id=50872035)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "Sadly, the owl died shortly after being captured, apparently from rodenticide poisoning. Its death d..." — @prosopts
-> "This has been going on for months, and is an increasingly talked about thing.Boston&#x2F;Cambridg..." — @GoofGarage
-
----
-
-### 12. The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
-> Score: 93 | Comments: 33
-
-**社区观点**: 未知
-
-🔗 [原文](https://jo3-l.dev/posts/chonky-sdk/)
-💬 [评论区](https://news.ycombinator.com/item?id=50906767)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "On a similar note, idle ChatGPT or Claude tabs take up around half a GB each i my browser... Somethi..." — @ummonk
-> "FWIW the Juggler code agent is also a Go desktop app, including both of those SDKs (plus Gemini and ..." — @julesrms
-
----
-
-### 13. ChatGPT: Chat, Work and Codex now share usage limits
-> Score: 93 | Comments: 64
-
-**社区观点**: 未知
-
-🔗 [原文](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-💬 [评论区](https://news.ycombinator.com/item?id=50906936)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "I am upset regarding this. I understand that it makes sense for them to do it, as people can abuse t..." — @suby
-> "It&#x27;s harder to use a gorillion tokens in the Chat web interfaces than agent harnesses, but you ..." — @furyofantares
-
----
-
-### 14. Fibmalloc, the new fastest general-purpose memory allocator
-> Score: 76 | Comments: 20
-
-**社区观点**: 未知
-
-🔗 [原文](https://github.com/rfgplk/fibmalloc)
-💬 [评论区](https://news.ycombinator.com/item?id=50907779)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "&quot;fast&quot; always comes at the cost of fragmentation, when you split a block you found quickly..." — @gopalv
-> "&quot;for game engines, servers and compute workers with predictable memory demand&quot;This remi..." — @mahboi
-
----
-
-### 15. This Weight Does Not Spark Joy
-> Score: 76 | Comments: 8
-
-**社区观点**: 未知
-
-🔗 [原文](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
-💬 [评论区](https://news.ycombinator.com/item?id=50905672)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "The author’s discussion of gated activations misses the most commonly used gated activation these da..." — @oofbey
-> "[dead]..." — @wiretrace
-
----
-
-### 16. Perplexity: The Browser in the Agent API
-> Score: 67 | Comments: 39
-
-**社区观点**: 未知
-
-🔗 [原文](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)
-💬 [评论区](https://news.ycombinator.com/item?id=50905922)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "I&#x27;m building something similar called REL (ht..." — @gbriel
-> "I&#x27;ve installed ketch in pi and I&#x27;m not sure why I&#x27;d need more...." — @maupin
-
----
-
-### 17. "Christmascene": A Christmas tree illuminated by quantum physics
-> Score: 61 | Comments: 7
-
-**社区观点**: 未知
-
-🔗 [原文](https://www.admin.ch/en/newnsb/zxLuwCDmpUy5)
-💬 [评论区](https://news.ycombinator.com/item?id=50866753)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "The video shows a symmetry to the way the tree&#x27;s &quot;lights&quot; illuminate, it feels like t..." — @__MatrixMan__
-> "Associated video on YouTube as linked in the article - <a href="https:&#x2F;&#x2F;www.youtube.com&#x..." — @EwanG
-
----
-
-### 18. Sprites 2
-> Score: 60 | Comments: 27
-
-**社区观点**: 未知
-
-🔗 [原文](https://docs.fly.io/sprites/sprites-2/overview)
-💬 [评论区](https://news.ycombinator.com/item?id=50906969)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "I don&#x27;t work for Fly, but our company was a design partner which meant we got to preview Sprite..." — @superchris
-> "The team has been working hard all year to get this out. I&#x27;m happy to answer any questions abou..." — @chrismccord
-
----
-
-### 19. Beal's Conjecture has been solved by OpenAI [pdf]
-> Score: 45 | Comments: 15
-
-**社区观点**: 未知
-
-🔗 [原文](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
-💬 [评论区](https://news.ycombinator.com/item?id=50905945)
-
-⚠️ *正文获取失败*
-
-💬 *精选评论*:
-> "I didn&#x27;t want to join the &quot;math is dead&quot; bandwagon, but I&#x27;m starting to feel les..." — @paulpauper
-> "dupe: https:&#x2F;&#x2F;news...." — @crtasm
-
----
-
-### 20. OpenPilot 1.0
-> Score: 36 | Comments: 6
+### 2. OpenPilot 1.0
+> Score: 916 | Comments: 318
 
 **社区观点**: 未知
 
@@ -325,165 +36,456 @@
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "&gt; Learned end-to-end from 10 Million Minutes of human driving.10M minutes doesn&#x27;t seem li..." — @arrsingh
-> "Awesome! I&#x27;ve briefly driven a car with OpenPilot before and it was very impressive. Unfortunat..." — @radlad
+> "I got a comma earlier this year since my commute changed to stop-and-go on the freeway, and my car&#..." — @chunkyks
+> "I&#x27;m much more worried about their safety record.  They&#x27;ve been involved in at least 2 cras..." — @druidsbane
 
 ---
 
-### 21. SoundSource 6.3 and New macOS Permissions
-> Score: 32 | Comments: 18
+### 3. We call upon Congress to protect open source and open-weight A.I.
+> Score: 869 | Comments: 293
 
 **社区观点**: 未知
 
-🔗 [原文](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/)
-💬 [评论区](https://news.ycombinator.com/item?id=50870561)
+🔗 [原文](https://openintelligence.foundation/protect-open-models/)
+💬 [评论区](https://news.ycombinator.com/item?id=50913048)
 
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "These permissions make me more likely to download, install, or pay for software on my mac.General..." — @big_toast
-> "For some reason the images in the article do not load for me in Firefox, but do in every other brows..." — @dallen33
+> "It&#x27;s kinda working well as is, similar to (and better than) copyright - you get some level of e..." — @siliconc0w
+> "Open models are great! but so far there are only a handful of companies whose incentives align with ..." — @subygan
 
 ---
 
-### 22. HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
-> Score: 30 | Comments: 3
+### 4. Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
+> Score: 746 | Comments: 200
 
 **社区观点**: 未知
 
-🔗 [原文](https://arxiv.org/abs/2612.19018)
-💬 [评论区](https://news.ycombinator.com/item?id=50906326)
+🔗 [原文](https://www.youtube.com/watch?v=1Lka-hNXP74)
+💬 [评论区](https://news.ycombinator.com/item?id=50912948)
 
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "Is this intended for coding? Are the benchmarks representative of coding, because many people find m..." — @esafak
-> "I use relatedb in a very similar way, the thing I am not doing is an acceptance criteria for what ge..." — @chews
+> "&gt; Update: LG got back to us&gt; LG informed us that they had issued a firmware update (version..." — @DuncanCoffee
+> "Well this be considered fraud or do the manufacturers have wiggle room that they technically never m..." — @0cf8612b2e1e
 
 ---
 
-### 23. Kyber – An OSS in-database reactivity engine for live queries in Postgres
-> Score: 27 | Comments: 6
+### 5. Gemini Decision 2
+> Score: 454 | Comments: 136
 
 **社区观点**: 未知
 
-🔗 [原文](https://kybersql.com/whitepaper)
-💬 [评论区](https://news.ycombinator.com/item?id=50907117)
+🔗 [原文](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+💬 [评论区](https://news.ycombinator.com/item?id=50911482)
 
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "I thought it was Kyber the realtime streaming&#x2F;control project: <a href="https:&#x2F;&#x2F;kyber..." — @teabee89
-> "Creator here.Started pulling on this thread a few months ago with the goal of having proper live ..." — @colinmcd
+> "Decision models are really interesting because you need to look for &quot;decision-model-shaped prob..." — @Alexander9
+> "One of my projects is a Latin language audio book site[0] where I get my Latin tutor to record some ..." — @spudlyo
 
 ---
 
-### 24. Windows testing 2 new sub system NtBasic and TrustedApp
-> Score: 26 | Comments: 12
+### 6. Go Contributions in the LLM Era
+> Score: 452 | Comments: 163
 
 **社区观点**: 未知
 
-🔗 [原文](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
-💬 [评论区](https://news.ycombinator.com/item?id=50907564)
+🔗 [原文](https://go.dev/blog/llm-era)
+💬 [评论区](https://news.ycombinator.com/item?id=50905666)
 
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "The article was interesting, but getting through constant LLMisms was a pain.How will an NtBasic ..." — @orthoxerox
-> "They aren&#x27;t silently doing anything.It was announced to the world at Ignite, how Windows is ..." — @pjmlp
+> "&gt; For these reasons, going forward, the Go project will expect that contributors have self-review..." — @flowerthoughts
+> "It seems we see a pretty massive split in approaches to AI code between foundational open source inf..." — @softwaredoug
 
 ---
 
-### 25. Meta is ripping books apart to scan them in bid to catch up with competitors
-> Score: 15 | Comments: 5
+### 7. I figured out how to handle cell phones in my classroom
+> Score: 389 | Comments: 307
 
 **社区观点**: 未知
 
-🔗 [原文](https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523)
-💬 [评论区](https://news.ycombinator.com/item?id=50908952)
+🔗 [原文](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
+💬 [评论区](https://news.ycombinator.com/item?id=50915069)
 
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "Obligatory reminder that the books would not be destroyed if it was not required by copyright law...." — @generalizations
-> "It would be cool to see attribution to copyrighted works in LLM output. I&#x27;d like to know why an..." — @flerchin
+> "It’s really curious and surprising how different peoples experiences (or memories) of high-school (o..." — @klausa
+> "&gt; Apparently, what they needed most was a speech that said “do what I do,” not just “do what I sa..." — @mettamage
 
 ---
 
-### 26. I found a bird in Gaussian primes, 16,658,629,816,256,936,467 from the origin
-> Score: 12 | Comments: 0
+### 8. Privacy and Security Notice: Health100 Personal Health Records Privacy Policy
+> Score: 374 | Comments: 107
 
 **社区观点**: 未知
 
-🔗 [原文](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
-💬 [评论区](https://news.ycombinator.com/item?id=50877143)
-
-⚠️ *正文获取失败*
-
----
-
-### 27. Lyria 4: Evolving music generation into co-production
-> Score: 6 | Comments: 1
-
-**社区观点**: 未知
-
-🔗 [原文](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
-💬 [评论区](https://news.ycombinator.com/item?id=50908817)
+🔗 [原文](https://www.health100.com/phr_privacy_policy)
+💬 [评论区](https://news.ycombinator.com/item?id=50910525)
 
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "It&#x27;s kind of interesting to me that visual art, images, and video seem like the easiest AI gene..." — @api
-> "[dead]..." — @aanet
+> "I skimmed and searched but it seems like:
+1. They sell the ads based on personal data if you agree t..." — @thereader12
+> "I don’t understand how anyone needs an app. My doctor sends the prescription to a CVS location. They..." — @kccqzy
 
 ---
 
-## 💬 Ask HN (2)
-
-### 1. Ask HN: How do I stop getting dumber
-> Score: 334 | Comments: 267
+### 9. ZRuby: A Ruby Implementation in Zig
+> Score: 277 | Comments: 44
 
 **社区观点**: 未知
 
-💬 [评论区](https://news.ycombinator.com/item?id=50906074)
+🔗 [原文](https://github.com/tenderlove/zruby)
+💬 [评论区](https://news.ycombinator.com/item?id=50906148)
 
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "Stay curious.One of the most impactful pieces of programming advice I ever picked up was from Bra..." — @simonw
-> "It&#x27;s hard because there is a conflict between the following:1. If you don&#x27;t spend any t..." — @zeroonetwothree
+> "Hello! Happy to answer any questions here. I posted kind of a roadmap on the Zig forum:<a href="h..." — @tenderlove
+> "I can see the following strategy working out:* 1. A new Ruby implementation that supports somethi..." — @iagooar
 
 ---
 
-### 2. Ask HN: Are you using your co-workers vibecoded tools?
-> Score: 46 | Comments: 31
+### 10. AI was cheap until we couldn't work without it
+> Score: 274 | Comments: 309
 
 **社区观点**: 未知
 
-💬 [评论区](https://news.ycombinator.com/item?id=50908326)
+🔗 [原文](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
+💬 [评论区](https://news.ycombinator.com/item?id=50911359)
 
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "Seeing this everywhere lately. I think when it takes 20 minutes to build your own thing, there is mo..." — @fathermarz
-> "No. Most are either very specific to a coworker&#x27;s needs or an inferior version of an existing t..." — @tarballing
+> "AI looked cheap when we thought that we could spend $10 and produce something worth $100. It doesn’t..." — @kgwgk
+> "I&#x27;m not too worried, dollar per token will continue to fall as intelligence per token continues..." — @mr_roboto
 
 ---
 
-## 🚀 Show HN (1)
-
-### 1. Show HN: QR Torture Lab – 112 simulated QR code stress tests
-> Score: 35 | Comments: 4
+### 11. AI attack tools are making margin calls on tech debt
+> Score: 253 | Comments: 177
 
 **社区观点**: 未知
 
-🔗 [原文](https://threedollarqrcode.com/qr-print-lab/)
-💬 [评论区](https://news.ycombinator.com/item?id=50867706)
+🔗 [原文](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+💬 [评论区](https://news.ycombinator.com/item?id=50914441)
 
 ⚠️ *正文获取失败*
 
 💬 *精选评论*:
-> "Your tests should also take error correction level into account; QR codes specify four levels (L, M,..." — @nneonneo
-> "Interestingly, my phone camera is able to tolerate more stress than jsQR and ZXing...." — @surround
+> "It’s hard to see a long-term solution to these AI tools dramatically expanding the surface area for ..." — @achristenson
+> "This most likely tried hitting us last weekend:<a href="https:&#x2F;&#x2F;x.com&#x2F;GruPiotr&#x2..." — @piotrgrudzien
+
+---
+
+### 12. The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
+> Score: 229 | Comments: 119
+
+**社区观点**: 未知
+
+🔗 [原文](https://jo3-l.dev/posts/chonky-sdk/)
+💬 [评论区](https://news.ycombinator.com/item?id=50906767)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "FWIW the Juggler code agent is also a Go desktop app, including both of those SDKs (plus Gemini and ..." — @julesrms
+> "Nice write up! I work on the API at OpenAI, and can probably shed a little light on the questions he..." — @justinblat
+
+---
+
+### 13. Way faster lossless compression with LLMs
+> Score: 145 | Comments: 73
+
+**社区观点**: 未知
+
+🔗 [原文](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
+💬 [评论区](https://news.ycombinator.com/item?id=50913660)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "Lossy compression with LLMs is much more fun. Try asking it to describe a picture (or video) in X wo..." — @askvictor
+> "In case it&#x27;s not clear, this is about using an open-weight LLM&#x27;s next-token probability di..." — @dooglius
+
+---
+
+### 14. Hospital closures cut patient mortality by shifting patients to better hospitals
+> Score: 135 | Comments: 89
+
+**社区观点**: 未知
+
+🔗 [原文](https://www.aeaweb.org/articles?id=10.1257/aer.20231366)
+💬 [评论区](https://news.ycombinator.com/item?id=50912733)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "I heard that there was some anxiety around NYC ambulances when it was discovered that people died en..." — @clickety_clack
+> "&quot;but the effect varies wildly&quot; is doing a lot of work here. If you close a rural hospital,..." — @AnneTrotter
+
+---
+
+### 15. Elliptic Curve Discrete Logarithms in L[1/2] Time
+> Score: 128 | Comments: 41
+
+**社区观点**: 未知
+
+🔗 [原文](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026)
+💬 [评论区](https://news.ycombinator.com/item?id=50914594)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "This paper from Kaiyi Zhang, even though it states it hasn&#x27;t been human reviewed, has been shar..." — @dhx
+> "https:&#x2F;&#..." — @pelican0
+
+---
+
+### 16. 10 years after "stop training radiologists", AI fails 81-93% of full CT reports
+> Score: 100 | Comments: 52
+
+**社区观点**: 未知
+
+🔗 [原文](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
+💬 [评论区](https://news.ycombinator.com/item?id=50917761)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "Correct me if I’m wrong, but typically when we speak about “AI” and “radiology” we mean a specialize..." — @vld_chk
+> "It&#x27;s a little unfair to stock, unannealed LLMs for this. Performance would improve by a lot if ..." — @xelananv
+
+---
+
+### 17. North Korea behind 83% of global crypto theft in 2026, report says
+> Score: 86 | Comments: 40
+
+**社区观点**: 未知
+
+🔗 [原文](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
+💬 [评论区](https://news.ycombinator.com/item?id=50916849)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "The article says that North Korea uses this stolen cryptocurrency to advance its nuclear and ballist..." — @AnonHP
+> "Misleading headline to use a percentage, a year, and &quot;global&quot; when the vast majority of th..." — @BoppreH
+
+---
+
+### 18. Al Leong, 'Most Killed Man in Hollywood,' Dies at 74
+> Score: 81 | Comments: 17
+
+**社区观点**: 未知
+
+🔗 [原文](https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/)
+💬 [评论区](https://news.ycombinator.com/item?id=50869955)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "He was the first character&#x2F;bit actor that I recognized across multiple films (&quot;Die Hard&qu..." — @alexjplant
+> "I loved his wedding invitation published by his in-laws in 1991:<a href="https:&#x2F;&#x2F;x.com&..." — @drayfield
+
+---
+
+### 19. Fiat EV for €9990
+> Score: 80 | Comments: 125
+
+**社区观点**: 未知
+
+🔗 [原文](https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore)
+💬 [评论区](https://news.ycombinator.com/item?id=50917218)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "That’s the topolino, it’s a quadricycle with a top speed of 45kph and a range of 75 (28mph and 47 mi..." — @masklinn
+> "It&#x27;s a Citroen Ami.Dacia has been selling a real EV for 14 280 € <a href="https:&#x2F;&#x2F;..." — @j_leboulanger
+
+---
+
+### 20. The 'magical' Shell history: Atuin
+> Score: 64 | Comments: 39
+
+**社区观点**: 未知
+
+🔗 [原文](https://swissmakers.ch/en/shell-history-atuin/)
+💬 [评论区](https://news.ycombinator.com/item?id=50900295)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "Atuin is interesting but I never really gave it a go as I think using my shell&#x27;s native history..." — @chrysoprace
+> "Used to use it. The results are garbage now. It recommends a typo from like 6 months ago over someth..." — @kristopolous
+
+---
+
+### 21. Volumetric clouds in WebGL 2, rendered in real time in the browser
+> Score: 58 | Comments: 10
+
+**社区观点**: 未知
+
+🔗 [原文](https://cloud-lab-lovis.vercel.app)
+💬 [评论区](https://news.ycombinator.com/item?id=50917360)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "As someone who&#x27;s made a toy cloud renderer, this is very impressive, well done. Are the clouds ..." — @nickludlam
+> "Truly beautiful. Combined with a landscape generator, this would make a fantastic art installation...." — @72deluxe
+
+---
+
+### 22. New Number Theory Results
+> Score: 54 | Comments: 17
+
+**社区观点**: 未知
+
+🔗 [原文](https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/)
+💬 [评论区](https://news.ycombinator.com/item?id=50880194)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "Would this be a counterargument to the arguments that were stated some time ago that doing math usin..." — @v9v
+> "Can someone explain arithmetic&#x2F;Euclidian tensor geometry for a layperson? I&#x27;m familiar wit..." — @rhdunn
+
+---
+
+### 23. Myths of Maths: The Golden Ratio
+> Score: 50 | Comments: 12
+
+**社区观点**: 未知
+
+🔗 [原文](https://plus.maths.org/myths-maths-golden-ratio)
+💬 [评论区](https://news.ycombinator.com/item?id=50873515)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "&gt; Psychological studies showing different rectangles to groups of people seem to indicate that th..." — @adrian_b
+> "Tibees had a great video[1] a few months ago that covers quite similar ground. It&#x27;s more focuse..." — @raphlinus
+
+---
+
+### 24. New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index
+> Score: 43 | Comments: 9
+
+**社区观点**: 未知
+
+🔗 [原文](https://twitter.com/ArtificialAnlys/status/2133008110524805444)
+💬 [评论区](https://news.ycombinator.com/item?id=50916885)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "Notice this score is with the DeepSeek Harness.The full intelligence index score sitting at 41 st..." — @chvid
+> "Slight tangent, models without harnesses still hallucinate and fuckup a lot. People should try direc..." — @orwin
+
+---
+
+### 25. A one-instruction set computer (OISC)
+> Score: 31 | Comments: 1
+
+**社区观点**: 未知
+
+🔗 [原文](https://en.wikipedia.org/wiki/One-instruction_set_computer)
+💬 [评论区](https://news.ycombinator.com/item?id=50868316)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "I was expecting to see mov mentioned in there: <a href="https:&#x2F;&#x2F;harrisonwl.github.io&#x2F;..." — @znpy
+
+---
+
+### 26. Pwned Rewind: Your Data Breach History in Review
+> Score: 15 | Comments: 1
+
+**社区观点**: 未知
+
+🔗 [原文](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
+💬 [评论区](https://news.ycombinator.com/item?id=50917420)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "A long breach list fingerprints you. Anyone holding those dumps could still intersect them and pull ..." — @rperkins42
+
+---
+
+### 27. Want to avoid mosquito bites? Skip the beer and sleep alone
+> Score: 11 | Comments: 5
+
+**社区观点**: 未知
+
+🔗 [原文](https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/)
+💬 [评论区](https://news.ycombinator.com/item?id=50860679)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "I don&#x27;t drink beer or alcohol and I sleep alone, and I currently have like 5-6 mosquito bites f..." — @littlecranky67
+> "No...." — @throwaway742
+
+---
+
+## 🚀 Show HN (3)
+
+### 1. Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound
+> Score: 68 | Comments: 15
+
+**社区观点**: 未知
+
+🔗 [原文](https://sparkyniner.github.io/undertone/)
+💬 [评论区](https://news.ycombinator.com/item?id=50914988)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "Such a cool project, this is great. Thanks for sharing!..." — @_fw
+> "Also a 3rd device can relay the message between devices if the device is out of reach without being ..." — @1sairajbalaji
+
+---
+
+### 2. Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server
+> Score: 21 | Comments: 6
+
+**社区观点**: 未知
+
+🔗 [原文](https://github.com/yazinsai/localgpt)
+💬 [评论区](https://news.ycombinator.com/item?id=50914919)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "Maybe I missed something but why does this need a gateway on the server instead of just hitting the ..." — @nolok
+> "ChatGPT app is a great native app, why does this app uses web tech stack (React Native + Expo + Type..." — @rubymamis
+
+---
+
+### 3. Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show
+> Score: 8 | Comments: 5
+
+**社区观点**: 未知
+
+🔗 [原文](https://television.wiki/)
+💬 [评论区](https://news.ycombinator.com/item?id=50916764)
+
+⚠️ *正文获取失败*
+
+💬 *精选评论*:
+> "Could you not save&#x2F;cache the generated videos, so that we can watch one that was previously gen..." — @addandsubtract
+> "I watched a few different videos. This concept is so good, I really enjoyed. Do you have a video wit..." — @OliviaRotherham
 
 ---
